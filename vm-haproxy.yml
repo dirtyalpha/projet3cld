@@ -1,0 +1,35 @@
+#cloud-config
+
+# Mettre le bon timezone
+timezone: Europe/Paris
+
+# Créer un utilisateur (ubuntu)
+users:
+  - name: ubuntu
+    gecos: Ubuntu User
+    shell: /bin/bash
+    home: /home/ubuntu
+    groups: users,admin,wheel,lxd,docker
+    sudo: ALL=(ALL) NOPASSWD:ALL
+
+# Update et upgrade
+package_update: true
+package_upgrade: true
+
+# Installation des packages nécessaire (uidmap pour docker rootless)
+packages:
+  - apt-transport-https
+  - bash-completion
+  - ca-certificates
+  - curl
+  - git
+  - haproxy
+
+runcmd:
+  # Hardening firewall ufw
+  # - ufw default allow outgoing
+  # - ufw allow OpenSSH
+  # - ufw allow 22/tcp
+  # - ufw allow 80/tcp
+  # - ufw limit ssh/tcp
+  # - ufw --force enable
