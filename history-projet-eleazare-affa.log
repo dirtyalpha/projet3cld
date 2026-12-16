@@ -1,0 +1,735 @@
+    1  ip all
+    2  ip a
+    3  sudo apt update && apt upgrade -y
+    4  curl -f https://zed.dev/install.sh | sh
+    5  apt install curl
+    6  sudo apt install curl
+    7  su
+    8  sudo usermod -aG sudo eleazare
+    9  su
+   10  sudo apt install curl
+   11  su
+   12  exit
+   13  pwd
+   14  sudo mkdir projet-go
+   15  ls
+   16  ls -a
+   17  cat Documents
+   18  cd Documents
+   19  ls
+   20  sudo rmdir projet-go
+   21  cd .
+   22  ls
+   23  cd ..
+   24  sudo rmdir projet-go
+   25  ls
+   26  mkdir docker_project
+   27  cd docker_project
+   28  docker run hello world
+   29  sudo docker run hello world
+   30  cd..
+   31  cd ..
+   32  ls
+   33  cd ..
+   34  ls
+   35  sudo docker run hello world
+   36  docker ps
+   37  sudo docker ps
+   38  cd /home/eleazare/docker_project/
+   39  sudo docker run hello-world
+   40  sudo mkdir golang_project
+   41  ls
+   42  cd golang_project/
+   43  touch first_project
+   44  sudo touch first_project
+   45  ls
+   46  mkdir dev.container
+   47  sudo mkdir dev.container
+   48  nano .devcontainer/devcontainer.json
+   49  ls
+   50  sudo rm first_project 
+   51  cd
+   52  cd docker_project/golang_project/
+   53  ls
+   54  cd dev.container/
+   55  sudo touch devcontainer.json
+   56  ls
+   57  nano devcontainer.json 
+   58  sudo nano devcontainer.json 
+   59  man
+   60  man sudo
+   61  sudo usermod -aG sudo eleazare
+   62  groups eleazare
+   63  sudo usermod -aG docker eleazare
+   64  sudo groupadd docker
+   65  groups eleazare
+   66  exit
+   67  uname -a
+   68  groups
+   69  docker ps
+   70  sudo docker ps
+   71  su
+   72  docker ps
+   73  docker run hello-world
+   74  docker ps
+   75  docker ps -a
+   76  go mod init goproject
+   77  docker run hello-world
+   78  ls
+   79  go mod init goproject
+   80  docker ps
+   81  cd golang_project
+   82  ls
+   83  pwd
+   84  cd golang8project
+   85  clear
+   86  cd
+   87  ls
+   88  cd docker_project
+   89  ls
+   90  cd golang_project
+   91  ls
+   92  mv dev.container .dev.container
+   93  sudo mv dev.container .dev.container
+   94  ls
+   95  mv .dev.container .devcontainer
+   96  sudo mv .dev.container .devcontainer
+   97  ls
+   98  PS1="My new prompt:"
+   99  pwd
+  100  exit
+  101  tree bash
+  102  ~nano ~/.bashrc
+  103  exit
+  104  nano ~/.bashrc
+  105  exit
+  106  ps aux | grep sleep
+  107  cloud-init.yaml
+  108  nano docker-nginx.yaml
+  109  [200~multipass launch --name web-server --cloud-init docker-nginx.yaml
+  110  multipass launch --name web-server --cloud-init docker-nginx.yaml
+  111  snap list multipass
+  112  sudo snap changes
+  113  snap run multipass version
+  114  cat << 'EOF' > access.log
+  115  192.168.1.10 - GET /index.html 200
+  116  10.0.0.5 - POST /login 401
+  117  192.168.1.12 - GET /about.html 200
+  118  10.0.0.5 - POST /login 401
+  119  172.16.0.4 - GET /admin 403
+  120  10.0.0.5 - POST /login 401
+  121  192.168.1.10 - GET /contact.html 200
+  122  10.0.0.8 - GET /index.html 200
+  123  10.0.0.5 - POST /login 200
+  124  172.16.0.4 - GET /config.php 404
+  125  192.168.1.15 - GET /index.html 200
+  126  10.0.0.5 - GET /dashboard 200
+  127  172.16.0.4 - GET /admin 403
+  128  EOF
+  129  ls
+  130  cat access.log
+  131  pwd
+  132  ls acces.log
+  133  pwd
+  134  ls
+  135  clear
+  136  sudo updateupgrade
+  137  sudo apt instal cloud-init
+  138  sudo apt install cloud-init
+  139  sudo install snapd
+  140  sudo apt install snapd
+  141  sudo snap install multipass
+  142  ls
+  143  [200~multipass launch --name web-server --cloud-init docker-nginx.yaml
+  144  multipass launch --name web-serber --cloud-init docker-nginx.yqml
+  145  systemctl status multipass
+  146  multipass launch --name web-server --cloud-init docker-nginx.yaml
+  147  multipass version
+  148  snap services multipass
+  149  multipass list
+  150  /snap/bin/multipass version
+  151  rebot
+  152  reboot
+  153  multipass launch --name web-server --cloud-init docker-nginx.yaml
+  154  docker ps
+  155  docker ps -a
+  156  multipass shell web-server
+  157  mp shell web-server
+  158  multipass shell web-server
+  159  multipass stop web-server
+  160  ls
+  161  nano docker-nginx-2.yaml
+  162  multipass launch --name web-server-2 --cloud-init docker-nginx-2.yaml
+  163  nano docker-nginx-2.yaml
+  164  multipass launch --name web-server-2 --cloud-init docker-nginx-2.yaml
+  165  nano docker-nginx-2.yaml
+  166  multipass launch --name web-server-2 --cloud-init docker-nginx-2.yaml
+  167  nano docker-nginx-2.yaml
+  168  rm docker-nginx-2.yaml 
+  169  nano docker-nginx-2.yaml
+  170  multipass shell web-server-2
+  171  multipass sheel web-server-2
+  172  multipass shell web-server-2
+  173  multipass list
+  174  multipass delete web-server-2
+  175  nano docker-nginx-2.yaml 
+  176  multipass launch --name web-server-2 --cloud-init docker-nginx-2.yaml
+  177  multipass launch --name web-server-3 --cloud-init docker-nginx-2.yaml
+  178  multipass shell web-server-3
+  179  nano docker-nginx-2.yaml 
+  180  nano nginx-only.yaml
+  181  multipass launch --name web-server-nginx --cloud-init nginx-only.yaml
+  182  nano nginx-only.yaml
+  183  multipass launch --name web-server-nginx --cloud-init nginx-only.yaml
+  184  nano nginx-only.yaml
+  185  multipass launch --name web-server-nginx --cloud-init nginx-only.yaml
+  186  nano nginx-only.yaml
+  187  multipass launch --name web-server-nginx --cloud-init nginx-only.yaml
+  188  mutlipass shell web-server-nginx
+  189  multipass shell web-server-nginx
+  190  mkdir mon-site-docker && cd mon-site-docker
+  191  mkdir mon-site-nginx
+  192  cd mon-site-nginx/
+  193  multipass web-server-nginx
+  194  multipass shell web-server-nginx
+  195  ls
+  196  pwd
+  197  cd .
+  198  ls
+  199  ls -a
+  200  pwd
+  201  cd ..
+  202  ls
+  203  rm mon-site-nginx/
+  204  multipass transfer web-server-nginx:/var/www/html/index.html
+  205  multipass transfer web-server-nginx:/var/www/html/index.html .
+  206  ls
+  207  rmdir mon-site-nginx
+  208  pwd
+  209  mv mon-site-docker mon-site-nginx
+  210  docker 3rdofname
+  211  docker login
+  212  docker build -t 3rdofname/mon-site-nginx:latest
+  213  docker buildx build -t 3rdofname/mon-site-nginx:latest
+  214  docker build -t 3rdofname/mon-site-nginx:latest .
+  215  ls
+  216  pwd
+  217  nano Dockerfile.txt
+  218  ls
+  219  mv Dockerfile.txt Dockerfile
+  220  ls
+  221  docker build -t 3rdofname/mon-site-nginx:latest .
+  222  nano Dockerfile
+  223  docker build -t 3rdofname/mon-site-nginx:latest .
+  224  docker push 3rdofname/mon-site-nginx:latest
+  225  docker run -d -p 8080:80 3rdofname/mon-site-nginx:latest
+  226  docker ps
+  227  ip a
+  228  docker ps
+  229  ls
+  230  pwd
+  231  cd /
+  232  ls
+  233  cd usr/bin
+  234  ls
+  235  pwd
+  236  cd ..
+  237  ls
+  238  cd games
+  239  ls
+  240  pwd
+  241  cd usr/include
+  242  ls
+  243  pwd
+  244  cd ..
+  245  cd include
+  246  ls
+  247  cd ..
+  248  cd lib
+  249  ls
+  250  cd
+  251  cd /
+  252  ls
+  253  cd dev
+  254  ls
+  255  cd /
+  256  cd mnt
+  257  ls
+  258  pwd
+  259  cd ..
+  260  ls
+  261  cd
+  262  pwd
+  263  multipass list
+  264  multipass delete web-server
+  265  multipass delete web-server-2
+  266  snap install codium --classic
+  267  run vscodium
+  268  open vscodium
+  269  $ # Get the code
+  270  $ git clone https://github.com/appseed-projects/06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5.git
+  271  $ cd 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5
+  272  git clone https://github.com/appseed-projects/06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5.git
+  273  cd 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5
+  274  virtualenv env
+  275  source env/bin/activate
+  276  pwd
+  277  virtualenv env
+  278  pip3 install virtualenv
+  279  apt install pip3
+  280  sudo apt instal pip3
+  281  sudo apt install pip3
+  282  sudo apt update
+  283  sudo apt install python3-pip
+  284  pwd
+  285  virtualenv env
+  286  pip3 install virtuaenv
+  287  sudo apt install pyhton3-xyz
+  288  apt search python3-xyz
+  289  sudo apt install python3-xyzservices/stable 2025.4.0-1 all
+  290  sudo apt install python3-xyz
+  291  pip install virtualenv
+  292  sudo apt install python3-full python3-venv
+  293  python3 -m venv env
+  294  source env/bin/activate
+  295  pip3 install -r requirements.txt
+  296  python manage.py makemigrations
+  297  python manage.py migrate
+  298  pip show django
+  299  pip install legacy-cgi
+  300  python manage.py migrate
+  301  pip install --upgrade django
+  302  python manage.py migrate
+  303  deactivate
+  304  rm -rf env
+  305  python3.11 -m venv env
+  306  source env/bin/activate
+  307  pip install -r requirements.txt
+  308  deactivate
+  309  rm -rf env
+  310  python3.11 -m venv env
+  311  virtualenv env
+  312  PWD
+  313  pwd
+  314  virtualenv env
+  315  source env/bin/activate
+  316  python3 -m venv env
+  317  source env/bin/activate
+  318  pip3 install -r requirements.txt
+  319  python manage.py makemigrations
+  320  pip install legacy-cgi
+  321  python manage.py migrate
+  322  $ python manage.py makemigrations
+  323  $ python manage.py migrate
+  324  python manage.py makemigrations
+  325  python manage.py migrate
+  326  python manage.py runserver
+  327  exit
+  328  ls
+  329  cat cloud-config-python-2 
+  330  exit
+  331  ls
+  332  rmdir 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  333  rmdir -f 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  334  rmdir --help
+  335  rmdir --ignore-fail-on-non-empty  06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  336  ls
+  337  rmdir --ignore-fail-on-non-empty 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  338  ls
+  339  cd 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  340  ls
+  341  cd .
+  342  ls
+  343  cd ..
+  344  ls
+  345  sudo rmdir --ignore-fail-on-non-empty 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  346  ls
+  347  rm 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  348  docker ps
+  349  rmdir 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  350  rm -rf 06ce5cca-e3c0-44ff-9c6f-cf11c35d45f5/
+  351  ls
+  352  cd dossiertest/
+  353  ls
+  354  cat << 'SCRIPT' > courses.txt
+  355  pomme,10;banane,5;ORANGE,12;poire,3;Pomme,10;kiwi,8
+  356  SCRIPT
+  357  ls
+  358  cat courses.txt
+  359  nano prenom.txt
+  360  sort prenom.txt && cat prenom.txt
+  361  sort prenom.txt
+  362  sort -r prenom.txt 
+  363  df -h
+  364  sort -n df -h
+  365  sort -h df
+  366  df
+  367  df -h 
+  368  df -h | tee donne-stockage.txt
+  369  ls
+  370  sort donne-stockage.txt 
+  371  sort -n donne-stockage.txt 
+  372  rm donne-stockage.txt 
+  373  ls
+  374  df -h | tee donnee.txt
+  375  sort -k2 n donnee.txt 
+  376  ls
+  377  sort -k2 n donnee.txt 
+  378  ls
+  379  nano donnee.txt
+  380  sort -k2 -n donnee.txt 
+  381  ls
+  382  rm donnee.txt 
+  383  cd dossiertest/
+  384  ls
+  385  echo courses.txt 
+  386  cat courses.txt | tr '[:lower:] '[:upper:] | tr ',' ' ' | tr ';' '/n' | sort
+  387  cat courses.txt | tr '[:lower:] '[:upper:]' | tr ',' ' ' | tr ';' '/n' | sort
+  388  ?
+  389  ls
+  390  cd dossiertest/
+  391  ls
+  392  cat courses.txt | | tr '[:lower:] '[:upper:]' |
+  393  cat courses.txt | | tr '[:lower:] '[:upper:]' 
+  394  cat courses.txt | tr '[:lower:] '[:upper:]' 
+  395  cat courses.txt
+  396  courses.txt < tr '[:lower:] '[:upper:]'
+  397  okay 
+  398  courses.txt < tr '[:lower:]' '[:upper:]'
+  399  cat courses.txt | tr '[:lower:]' '[:upper:]' 
+  400  cat courses.txt | tr '[:upper:]' '[:lower:]' 
+  401  cat courses.txt | tr '[:upper:]' '[:lower:]' | sort
+  402  cat courses.txt | tr '[:upper:]' '[:lower:]' | tr ';' 'n/'
+  403  cat courses.txt | tr '[:upper:]' '[:lower:]' | tr ';' '/n'
+  404  cat courses.txt | tr '[:upper:]' '[:lower:]' | tr ';' '\n'
+  405  cat courses.txt | tr '[:upper:]' '[:lower:]' | tr ';' '\n' 
+  406  cat courses.txt | tr '[:upper:]' '[:lower:]' | tr ';' '\n' | tr ',' ' ' | sort 
+  407  clear
+  408  ip a
+  409  clear
+  410  ip a | grep wlp2s0b1
+  411  ip a | grep wlp2s0b1 | nl -ba 
+  412  ip a | grep wlp2s0b1 | cut -d ' ' -f 2
+  413  ip a | grep wlp2s0b1 | cut -d ' ' -f 14
+  414  ip a | grep wlp2s0b1 | cut -d ' ' -f 15
+  415  ip a | grep wlp2s0b1 |
+  416  ip a | grep wlp2s0b1 
+  417  ip a | grep wlp2s0b1 | cut -d ' ' -f 15
+  418  ip a | grep wlp2s0b1 | grep inet |
+  419  ip a | grep wlp2s0b1 | grep inet
+  420  ip a | grep wlp2s0b1 | grep inet | cut -d '/' -f 1
+  421  ip a | grep wlp2s0b1 | grep inet | cut -d '/' -f 1 > commande_ip.txt
+  422  IP=commande.txt
+  423  rm commande.txt
+  424  rm commande_ip.txt 
+  425  ls
+  426  ip a | grep wlp2s0b1 | grep inet | cut -d '/' -f 1 > commande_ip.sh
+  427  chmod +x commande_ip.sh 
+  428  IP=commande.sh
+  429  IP
+  430  cat IP
+  431  cat $IP
+  432  IP=commande_ip.sh 
+  433  cat $IP
+  434  LS
+  435  ls
+  436  nano prog.sh
+  437  clear
+  438  ls
+  439  nano prog.sh
+  440  bash prog.sh
+  441  echo $IP
+  442  IP
+  443  cat $IP
+  444  echo $IP
+  445  ls
+  446  nl -ba courses.txt
+  447  cd dossiertest/
+  448  nl -ba courses.txt 
+  449  ls
+  450  ls -l
+  451  cat courses.txt 
+  452  cat courses.txt | tr ',' ' ' | tr ';' '\n' | tr '[:upper:]' '[:lower:]' | sort | tee liste_courses.txt 
+  453  ls
+  454  cat liste_courses.txt 
+  455  nl -ba liste_courses.txt 
+  456  cat liste_courses.txt 
+  457  cat /etc/hosts | nl -ba
+  458  cat df -h | nl -ba
+  459  df -h | nl -ba
+  460  ls
+  461  sed -i.bak 's/pomme/poire/' liste_courses.txt 
+  462  ls
+  463  cat liste_courses.txt
+  464  cat liste_courses.txt.bak 
+  465  ls
+  466  cat /dossiertest/file.txt
+  467  cat dossiertest/file.txt 
+  468  pr dossiertest/file.txt 
+  469  more dossiertest/file.txt 
+  470  more dossiertest/liste_courses.txt
+  471  less dossiertest/file.txt
+  472  ifconfig eth0
+  473  ifconfig
+  474  apt install ifconfig
+  475  sudo apt install ifconfig
+  476  ip a
+  477  ifconfig
+  478  cd dossiertest/
+  479  ls
+  480  cat
+  481  cat liste_courses.txt
+  482  cut -d ' ' -f 1 liste_courses.txt
+  483  cut -d ' ' -f 2 liste_courses.txt
+  484  kp a
+  485  ip a
+  486  ip a | grep '^i' 
+  487  ip a | grep 'inet'
+  488  ip a | grep wlp2s0b1
+  489  echo $PROC
+  490  $PROC='Go away'
+  491  PROC="Go away"
+  492  echo $PROC
+  493  nano hello.sh
+  494  cat < 'EOF' >> hello.sh
+  495  cat << 'EOF' > hello.sh
+  496  Hello, je suis ton premier programme
+  497  On va voir si je peux etre un script et un programme
+  498  Je pense que ca va marcher
+  499  EOF
+  500  ls
+  501  ./hello.sh
+  502  sudo chmod +x hello.sh
+  503  ls -l | grep hello.sh
+  504  chmod +x hello.sh
+  505  ./hello.sh
+  506  /.hello
+  507  ls
+  508  ./hello
+  509  hello.sh
+  510  run hello.sh
+  511  ./hello
+  512  /.hello
+  513  ./hello.sh
+  514  cat hello.sh
+  515  bash hello.sh
+  516  nano hello.sh 
+  517  bash hello.sh
+  518  rm -f hello.sh
+  519  ls
+  520  nano prog.sh
+  521  ip a
+  522  nano prog.sh
+  523  PROG=prog.sh
+  524  echo $PROG
+  525  PROG
+  526  bash PROG
+  527  bash $PROG
+  528  nano $PROG
+  529  nano prog.sh
+  530  cat $IP
+  531  echo $IP
+  532  cat $IP
+  533  ls
+  534  nano commande_ip.sh
+  535  ls
+  536  nano script.sh
+  537  ip neigh
+  538  ping 192.168.1.30
+  539  traceroute 192.168.1.30
+  540  top
+  541  free -h
+  542  df -h
+  543  ls
+  544  ls
+  545  nano script.sh
+  546  nano
+  547  ip neigh
+  548  ip neigh show 
+  549  arp -n
+  550  sudo qpt updqte && sudo apt install speedtest-cli -y
+  551  sudo apt update && sudo apt install speedtest-cli -y
+  552  ls
+  553  cd ecole/projet-ecole/
+  554  ls
+  555  cd ecole
+  556  ls
+  557  cd projet_dataops
+  558  ls
+  559  nano docker-compose.yml 
+  560  sudo docker compose up -d
+  561  nano docker-compose.yml 
+  562  sudo docker compose up -d
+  563  nano docker-compose.yml 
+  564  sudo docker compose up -d
+  565  docker pull nginx/nginx:latest
+  566  sudo docker pull nginx/nginx:latest
+  567  sudo docker pull nginx
+  568  clear
+  569  sudo docker pull nginx:latest
+  570  sudo docker pull metabase/metabase:latest
+  571  docker pull metabase/metabase:v0.65.8~
+  572  docker pull metabase/metabase:v0.65.8
+  573  nano docker-compose.yml 
+  574  sudo docker compose up -d
+  575  ls
+  576  docker ps
+  577  clear
+  578  find / -type f "known_hosts"
+  579  find .. -type f "known_hosts"
+  580  ls
+  581  cd /
+  582  ls
+  583  cd home/eleazare/.ssh/known_hosts
+  584  cd home/eleazare/.ssh/
+  585  ls
+  586  cat known_hosts
+  587  cat id_ed25519.Pub
+  588  cat id_ed25519.pub 
+  589  ls
+  590  cd ..
+  591  ls
+  592  cd ecole
+  593  cd projet_dataops/
+  594  ls
+  595  cat docker-compose.yml 
+  596  ip a
+  597  clear
+  598  docker ps
+  599  docker logs
+  600  cd
+  601  ls
+  602  cd ecole
+  603  ls
+  604  cd projet_dataops/
+  605  ls
+  606  sudo docker compose up -d
+  607  docker build -t script.js
+  608  docker build -t script.js .
+  609  docker run --rm script.js
+  610  docker ps
+  611  docker ps -a
+  612  docker network
+  613  docker inspect
+  614  clear
+  615  docker network
+  616  clear
+  617  docker inspect
+  618  docker ps
+  619  clear
+  620  docker inspect 0164ecc37fb4
+  621  docker run --rm --network reseau-dataops --env-file .env script.js
+  622  bash script.js
+  623  clear
+  624  cd /
+  625  ls
+  626  cat opt
+  627  cat sbin
+  628  cd sbin
+  629  ls
+  630  clear
+  631  ls
+  632  clear
+  633  cd ..
+  634  ls
+  635  cd root
+  636  su
+  637  Daddygladion03
+  638  su
+  639  docker ps
+  640  docker inspect network
+  641  docker inspect af0e025ea1f3 
+  642  docker ps
+  643  docker inspect 0164ecc37fb4
+  644  ls
+  645  cd ecole
+  646  cd projet_dataops/
+  647  ls
+  648  cd backup_dataops/
+  649  ls
+  650  nano sauvegarde.sh
+  651  docker ps
+  652  nano sauvegarde.sh
+  653  pwd
+  654  nano sauvegarde.sh
+  655  chmox +x sauvegarde.sh
+  656  chmod +x sauvegarde.sh
+  657  bash sauvegarde.sh
+  658  nano sauvegarde.sh
+  659  bash sauvegarde.sh
+  660  ls
+  661  cat dump_complet_%horodatage%.sql 
+  662  nano sauvegarde.sh
+  663  bash sauvegarde.sh
+  664  ls
+  665  rm dump_complet_%horodatage%.sql 
+  666  ls
+  667  rm sauvegarde.bat 
+  668  ls
+  669  cd ..
+  670  ls
+  671  cat script2.js 
+  672  nl script2.js 
+  673  nl script.js 
+  674  clear
+  675  ls
+  676  docker ps
+  677  ls
+  678  cd ..
+  679  ls
+  680  cd ..
+  681  ls
+  682  ls -a
+  683  cat .bash_aliases 
+  684  docker run --rm --network reseau-dataops --env-file .env script2.js
+  685  cd ecole
+  686  ls
+  687  cd projet_dataops/
+  688  ls
+  689  docker run --rm --network reseau-dataops --env-file .env script2.js
+  690  docker build -t script2.js .
+  691  docker run --rm --network reseau-dataops --env-file .env script2.js
+  692  npm install --save-dev jest
+  693  ls
+  694  nano package.json
+  695  nano package-lock.json
+  696  cat package-lock.json | grep -i "script" | nl 
+  697  nano package.json
+  698  nano data.test.js
+  699  npm test
+  700  nano package.json
+  701  npm test
+  702  npm install dotenv mysql2
+  703  npm test
+  704  docker exec -it mysql_db npm test
+  705  sudo docker exec -it mysql_db npm test
+  706  ls
+  707  docker ps
+  708  run-etl
+  709  nano /home/eleazare/.bash_aliases
+  710  ls
+  711  sudo nano /home/eleazare/.bash_aliases
+  712  docker build -t script2.js .
+  713  docker compose up -d --build
+  714  docker ps
+  715  sudo nano /home/eleazare/.bash_aliases
+  716  source /.bash_aliases
+  717  source /home/eleazare/.bash_aliases
+  718  cd ecole
+  719  cd projet_dataops/
+  720  run-etl
+  721  docker ps
+  722  run-etl
+  723  ls
+  724  docker ps
+  725  docker exec -it 5a99994f9407 npm test
+  726  docker ps
+  727  run-etl
+  728  multipass list
+  729  multipass delete --all --purge
+  730  pwd
+  731  ls
+  732  mkdir projet3cld
+  733  cd projet3cld/
+  734  ls
+  735  history > history-projet-eleazare-affa.log
