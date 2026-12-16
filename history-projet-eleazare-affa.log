@@ -725,11 +725,20 @@
   725  docker exec -it 5a99994f9407 npm test
   726  docker ps
   727  run-etl
-  728  multipass list
-  729  multipass delete --all --purge
-  730  pwd
-  731  ls
-  732  mkdir projet3cld
-  733  cd projet3cld/
-  734  ls
-  735  history > history-projet-eleazare-affa.log
+  728  ls
+  729  cd projet3cld/
+  730  ls
+  731  cat script.sh
+  732  nano script.sh 
+  733  nano vm-app.yml 
+  734  cat vm-app.yml 
+  735  clear
+  736  cat vm-app.yml 
+  737  clear
+  738  ls
+  739  cat vm-haproxy.yml
+  740  ls
+  741  cat history-projet-eleazare-affa.log 
+  742  cat history
+  743  history
+  744  history > history-projet-eleazare-affa.log 
