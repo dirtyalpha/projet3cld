@@ -1,1 +1,12 @@
+Le projet 3CLD a pour objectif de mettre en place un environnement de travail automatise de test
+
+          [Comment verifier la resilience d'une infrastructure cloud mais sans le support cloud en elle-meme ?]
+
+Solution : Simuler l'infrastructure de maniere local et avec des outils nous le permettant
+
+Outils : 
+
+MULTIPASS : pour la creation de VM
+CLOUD-INIT : pour la configuration automatise des VMS
+BASH : pour l'automatisation de l'infrastructure
 
